@@ -12,7 +12,7 @@ public class ConfigHandler extends DuskConfig {
 
 	@Entry public static boolean despawnTraderLlamasToo = true;
 	@Entry public static boolean onlyDespawnLlamasWhenLeashed = true;
-	@Entry public static boolean dropLeashesWhenLlamasDespawn = true;
+	@Entry public static boolean dropLeashesWhenLlamasDespawn = false;
 	@Entry public static boolean showDespawnParticles = true;
 	@Entry public static boolean drinkInvisibilityPotionToLeave = true;
 	@Entry(registry = "entity_type", filter = "mobs") public static String extraEntityTypesThatMayLeave = "rats:plague_doctor";
