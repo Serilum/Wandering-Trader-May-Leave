@@ -3,9 +3,9 @@ package com.serilum.wanderingtradermayleave.button;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.WidgetSprites;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.ARGB;
@@ -18,10 +18,10 @@ public class SmallTextButton extends Button {
 	}
 
 	@Override
-	protected void extractContents(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float a) {
+	protected void extractContents(GuiGraphicsExtractor guiGraphics) {
 		Font font = Minecraft.getInstance().font;
 
-		guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, SPRITES.get(this.active, this.isHoveredOrFocused()), this.getX(), this.getY(), this.getWidth(), this.getHeight(), ARGB.white(this.alpha));
+		guiGraphics.blitSprite(GuiPipeline.TEXTURED, SPRITES.get(this.active, this.isHighlighted()), this.getX(), this.getY(), this.getWidth(), this.getHeight(), ARGB.white(this.alpha));
 
 		float scale = 0.66f;
 		guiGraphics.pose().pushMatrix();

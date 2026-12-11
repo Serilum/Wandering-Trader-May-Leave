@@ -1,7 +1,7 @@
 package com.serilum.wanderingtradermayleave;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.wanderingtradermayleave.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.wanderingtradermayleave.neoforge.events.NeoForgeCommandRegisterEvent;
 import com.serilum.wanderingtradermayleave.util.Reference;

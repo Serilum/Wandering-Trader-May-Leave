@@ -1,6 +1,6 @@
 package com.serilum.wanderingtradermayleave.networking;
 
-import com.natamus.collective.implementations.networking.api.Network;
+import com.serilum.collective.implementations.networking.api.Network;
 import com.serilum.wanderingtradermayleave.networking.packets.ToClientShowPoofParticlesPacket;
 import com.serilum.wanderingtradermayleave.networking.packets.ToServerMakeWanderingTraderLeavePacket;
 

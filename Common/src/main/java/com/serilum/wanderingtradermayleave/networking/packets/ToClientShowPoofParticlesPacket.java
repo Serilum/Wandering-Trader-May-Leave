@@ -1,7 +1,7 @@
 package com.serilum.wanderingtradermayleave.networking.packets;
 
-import com.natamus.collective.implementations.networking.data.PacketContext;
-import com.natamus.collective.implementations.networking.data.Side;
+import com.serilum.collective.implementations.networking.data.PacketContext;
+import com.serilum.collective.implementations.networking.data.Side;
 import com.serilum.wanderingtradermayleave.config.ConfigHandler;
 import com.serilum.wanderingtradermayleave.util.Reference;
 import net.minecraft.client.Minecraft;

@@ -1,6 +1,6 @@
 package com.serilum.wanderingtradermayleave.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.wanderingtradermayleave.util.Reference;
 
 import java.util.Arrays;

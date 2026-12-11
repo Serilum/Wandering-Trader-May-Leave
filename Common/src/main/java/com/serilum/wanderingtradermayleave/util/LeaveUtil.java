@@ -1,8 +1,8 @@
 package com.serilum.wanderingtradermayleave.util;
 
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.TaskFunctions;
-import com.natamus.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.TaskFunctions;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
 import com.serilum.wanderingtradermayleave.config.ConfigHandler;
 import com.serilum.wanderingtradermayleave.networking.packets.ToClientShowPoofParticlesPacket;
 import net.minecraft.server.level.ServerPlayer;

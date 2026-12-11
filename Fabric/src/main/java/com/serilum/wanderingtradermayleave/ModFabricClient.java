@@ -2,7 +2,7 @@ package com.serilum.wanderingtradermayleave;
 
 import net.fabricmc.api.ClientModInitializer;
 import com.serilum.wanderingtradermayleave.util.Reference;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 
 public class ModFabricClient implements ClientModInitializer {
 	@Override

@@ -1,7 +1,7 @@
 package com.serilum.wanderingtradermayleave.util;
 
-import com.natamus.collective.functions.ScreenFunctions;
-import com.natamus.collective.implementations.networking.api.Dispatcher;
+import com.serilum.collective.functions.ScreenFunctions;
+import com.serilum.collective.implementations.networking.api.Dispatcher;
 import com.serilum.wanderingtradermayleave.button.SmallTextButton;
 import com.serilum.wanderingtradermayleave.networking.packets.ToServerMakeWanderingTraderLeavePacket;
 import net.minecraft.client.Minecraft;
